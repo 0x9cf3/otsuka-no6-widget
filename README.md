@@ -74,6 +74,12 @@ The arguments are the output file, the time (`HH:mm:ss`), the day of the month a
 
 The Otsuka Lotec No.6 uses a MIYOTA 9015 automatic movement with an in-house retrograde module: 26 jewels, 28,800 vph and about 40 hours of power reserve. If you like this widget, look at the real thing at Otsuka Lotec.
 
+## Support
+
+This widget is free and always will be. If it's useful to you, you can buy me a coffee:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/petevegas)
+
 ## Disclaimer
 
 This is an unofficial fan project for personal desktop use. It is not affiliated with, endorsed by or connected to Otsuka Lotec. The original watch design and the name belong to their owners. The code in this repository is licensed under the MIT License. That license covers the code only, not the watch design.
