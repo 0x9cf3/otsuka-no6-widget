@@ -420,26 +420,26 @@ namespace OtsukaNo6Widget
             "paPzEp1MvDx8jJoKGla2prlJOTubq6wMHCw8TGw8TGwsPFwcHDwMHDwMDC2Nfa7u7xh4eKzMzQ3+Dk4uPn6Ojr7+/x+fn79/f4t7O0qJ6W5uDbxcbIjIyP" +
             "bGtsj4+Oubm5wcLEwsPFw8TGxMXHw8TGw8TGw8TG3t3f8fLzgoOGxcXJ2tvf3t/j5OXo7u3v+fn6+Pj51NHTzMTC6+XiyMnLgICEbWtsjIuLuLe4wsLEws" +
             "PFxcbIxsjJxsbIxcbIw8XG3dze8fLzfH2AvL3B1dba2tvf4uLl7Ovt+Pf4+fj51dLUzMLA6+Xh0NDRfn6Bb25uh4aFt7e5wsPFv8DCw8TGxcfJxsfJxsfJ" +
-            "w8XG09LU8/P0fX2As7O4zs/U1tbb3t7h6efp9/X2+vr619PVysC+5t3Z39/fhYWHdHJygH99sbGywMHDvr/BwcHDw8TGxMXHxMXHwcPEwb/B9vb3iYmMqq" +
-            "qvxcbLzc/U19jc4+Hj9PHy+/z73Nrbx7682dDM7OrqlpWZeXZ3fHl4pKOku7u9uru8vLy+vr7Avr/Bv8DCvr/Bqqmr8fDxpKSmoKCkwcLHxMbLz9DU3dvd" +
-            "7enr/Pv74+Ljxb++y8G97urovr7BgH1/e3d2lZOTsrKztba4t7e5ubq8uLi6u7u9ubm7lZSWwr/BxMLDlpWZv8DFw8XKz9DV29nc6OTl+/n57u7uyMTEyr" +
-            "677+nj5ubmkI2Qe3d3iIaFrKytsrK0s7S2s7O1tLS2tbW3tbW3hoWIlY2Q19LTmZWYwcDEy8zR1dba3Nve5eLk+Pb29/f2393c0MvK3tjU6+rqnZqcf3p6" +
-            "hoOCp6aosrK1srO1sLCys7O1tbW3tLS2i4uNh3x+1tLRo6Civbm819fa2tvf3t7h5uPl9vX1+Pj45uXl1NHRx8TCycfHnJmZg39+iYaFo6Oks7O1srO1sL" +
-            "CytLS2t7e5tLS2mJSXgXZ119LPqKSmvri53t7g3Nzg4ODi5uTl9vX09/f35eTk0tHQwb69r6yqm5eWiISCjYqJoqKkr7Cyr6+xsLGztra4tra4sbGzpaGi" +
-            "kYiD2tXRo6Chwbu73+Di3Nzg39/h5eTl9/b19vb15eTj09HQw8C+sq6soJuajomHk5CPoqOkrK2vrKyvr6+xs7O1sbK0rq+xj3ddm4x76uTem5WWxsHB3t" +
-            "/h3Nzg3t3g5OPk+Pj39fX05eTj1dTSxsPBt7Owp6KgmJKPmZeWo6SmqKmrqamrrq6wr6+xq6yuqaqshG1WtKWW7+zomJGTxsDB3d7g3Nzg3dzf4+Pk+fn4" +
-            "8/Py5eTj19TTyMXEura0rKeln5mWnZybpqeqpaaoqKmrr7Cypqepo6SmoaKkgGtXzL+06ennlo2QyMLD3N3e3N3g3Nze5OTl+vr68fHx5OLi1tTTycbEu7" +
-            "e1raimoZyapKSkpKSonp6goKGjrq+xoqKknp+hmpudlIN74tjP1dbWlIyNysXG29vc29re3Nvd6Ofo+vr68O/v4+Hg1tPSycXEvLe1r6mnpaCdqausn6Cj" +
-            "k5SWl5iaqKmsm5yenJ2flpeZ0Lql6N/Turi3jIODysfH19fZ2Nfb29nc6+rr+vr67+7u4uHg1tPSycbEvbi2sKupqqajrrCylZeajY6SkpOWm5yfk5SWl5" +
-            "iajo+S4M2z49rOoJ2biIB/yMbG0NHV09LX2dbZ7Ovs+vr67+7u4+Hh19TTy8fGvrq4s62rsK2rtre6j5CUh4iMjI2QjI2Rh4iLi4yQgIKF2MWr3tbJl5WS" +
-            "f3l4w8HCycnNzMzQ1dHV6+jp+vr67+7u4+Hh19TTzMjGv7u5tK6ss6+uvL7CioyQgYKGgYGFent/d3h8eHp9cnN3t5t90Mi8lpSTe3d2uri7wcDGxMTIzs" +
-            "rO6OTl+/r68O/v5OLh2NTTzMfGv7q4tK6rsa2rw8bJio6SdXd7cnN2bW9yZ2ltZmdqZ2hrup18zsGvnZuaa2ZmpKCitLO3uLe8wr/C4tzc+/r58fDv5eLh" +
-            "2NXTzMfEv7m2s62pramlxsnLkZaaam1xYmRnYWNmWlxfXV5gYGJk0raV0sGpq6ihY2Bhh4aImpqepqWrt7K12NPR+vr48vHv5OLg19TRzcnFwLq2s6yoqq" +
-            "SgxMXFo6mtYmZpWFpdWFteU1VXUlVXUlRWzbSd0sGqwbuyVVNUZGRnd3h9h4WLoZqdycLA+vn27Ozq0M3Lz8vH19TQvrm1r6mkpqCcvLy8ur/DYWVpUlNW" +
-            "UVNVTE5PTlBRTE5Qp6Gc08a62dbVQkRGOzs/SUlNWlhde3V4sKqp9/b039/gvLi3xcG84uPilZWYc29woZmWsK+vzdLWbHB1U1RXT1FTSktOS01PSkxOmZ" +
-            "aZ0M3N3+HkMDI2NDU4QUFFTUxQbWlrnpmZ9PPy3N3fvbq6yMXD0tXYeHuAY19hnJWTpqSj19zff4SJW11gVFZYTE5QTk9ST1BTlpOX0tHS4OLkKSouMTI1" +
-            "Pj5BSUhLaWVnmpSU8vLy3N3fwr/Bzs7Qsra7d3l+ZmJkoZqZo6Kg2+DijZKXZ2ptYGJlVVdbU1RXU1VYl5SY0tHTyczOISMnLi4xOjo8RkZIZ2NlmZWV8v" +
-            "Hy29vdx8fJztDToKOof3+EbGhqp6KgoJ6d3uLklpufc3V5cHF1Y2VpW11hV1lcmJaZ09PWsbW5ISMmLCwvNzc5RENFZmRkmJaV8vLy2drcy8zOycrNoqSo" +
+            "w8XG09LU8/P0fX2As7O4zs/U1tbb3t7h6efp9/X2+vr62NTWysC+5NvX4N/fiYmLdXNzgH99r6+wv8DCvr/BwcHDw8TGxMXHxMXHwcPEwb/B9vb3iYmMqq" +
+            "qvxcbLzc/U19jc4+Hj9PHy+/v729nayL+929LO5+XllpWZeHV2fnt6pqWmu7y+uru8vLy+vr7Avr/Bv8DCvr/Bqqmr8fDxpKSmoKCkwcLHxMbLz9DU3dvd" +
+            "7+vt+/r63dvcyMC+2NDM5OLin5+ieXd4f3x7o6Kjubq7t7i6t7e5ubq8uLi6u7u9ubm7lZSWwr/BxMLDlpWZv8DFw8XKz9DV29nc7Onq+vr629jayMC+3N" +
+            "TR4N/flJSXdnR1gX99qKeovL2+tba4s7S2s7O1tLS2tbW3tbW3hoWIlY2Q19LTmZWYwcDEy8zR1dba3Nve6ebn+vn529nayMC+3NTQ393ek5OWdnN0goB+" +
+            "qKeovb2/tLW4srO1sLCys7O1tbW3tLS2i4uNh3x+1tLRo6Civbm819fa2tvf3d3g5+Tm+fn529nayMC+29TQ3dzckpKVdXJzhIGAqKenvr/AtLW3srO1sL" +
+            "CytLS2t7e5tLS2mJSXgXZ119LPqKSmvri53t7g3Nzg39/h5ePk+fj429nbx8C/2tPQ2trakZGUdHJzhoOBp6anv8DCsbK0r6+xsLGztra4tra4sbGzpaGi" +
+            "kYiD2tXRo6Chwbu73+Di3Nzg3d3f4uDh+fj429nbx8C/2dPQ2NjYj4+Tc3Fyh4SDp6amwcLErq+yrKyvr6+xs7O1sbK0rq+xj3ddm4x76uTem5WWxsHB3t" +
+            "/h3Nzg3Nve393e+Pj429nbx8C/2NLQ1dXWjY6Rcm9xioaFp6amwsTGqqyuqamrrq6wr6+xq6yuqaqshG1WtKWW7+zomJGTxsDB3d7g3Nzg2tnc29rb+Pf3" +
+            "29rbxsC/19HP0tPUjIyQcW5wjIiHpqWlxcbIp6mrp6iqr7Cypqepo6SmoaKkgGtXzL+06ennlo2QyMLD3N3e3N3g2dnb2dfY9/f329rcxsC/1tHPz9DSio" +
+            "qOcG1ujoqJpqWlxsjLoqSmn6Cirq+xoqKknp+hmpudlIN74tjP1dbWlIyNysXG29vc29re2NfZ2NXW9/b229rcxcDA1dDPzM3PiImNb2xtkIyLpqSkyMrM" +
+            "m52gl5iaqKmsm5yenJ2flpeZ0Lql6N/Turi3jIODysfH19fZ2Nfb19TX1tTV9vb229vcxcDA09DOycvNhoeLbmtsk46NpaSkyczOlpmckpOWm5yfk5SWl5" +
+            "iajo+S4M2z49rOoJ2biIB/yMbG0NHV09LX1NHU1NHS9vX129vdxMDA0s/Ox8jLhIWJbWlrlZCPpaSjy87QkpSYjI2QjI2Rh4iLi4yQgIKF2MWr3tbJl5WS" +
+            "f3l4w8HCycnNzMzQ0MzQ0M3N9fX129vdxMDA0c7OxMbJgoOIbGhql5KRpaOjzM/SjZCUgYGFent/d3h8eHp9cnN3t5t90Mi8lpSTe3d2uri7wcDGxMTIyc" +
+            "XJzMjJ9fT029vdxMDB0M7OwcPGgYKGa2dpmZSSpKOiztLUhomNc3R3bW9yZ2ltZmdqZ2hrup18zsGvnZuaa2ZmpKCitLO3uLe8vbq9x8HB9fT03Nzew8DB" +
+            "z83Nv8HEf4CFamZom5aUpKKi0NTWf4OHZGZpYWNmWlxfXV5gYGJk0raV0sGpq6ihY2Bhh4aImpqepqWrsq6wv7q59PTz3Nzew8DBzs3NvL/Dfn+EaWVnnZ" +
+            "eWpKKh09fZen6CWlxfWFteU1VXUlVXUlRWzbSd0sGqwbuyVVNUZGRnd3h9h4WLnpeatrCv9PPz3Nzew8DBzczNur3BfH6DaGVmnpiXo6Kh1trdeH2BVFVY" +
+            "UVNVTE5PTlBRTE5Qp6Gc08a62dbVQkRGOzs/SUlNWlhdenR3qKKi8/Pz3NzewsDBzczNubzAe32CaGRmoJqYo6Kg2N3ffYGGVVZZT1FTSktOS01PSkxOmZ" +
+            "aZ0M3N3+HkMDI2NDU4QUFFTUxQbWlrnpmZ8/Ly3Nzewb6/y8rKvsHFenyBZmJkn5mXpKKh2d7ghImOXF5hVFZYTE5QTk9ST1BTlpOX0tHS4OLkKSouMTI1" +
+            "Pj5BSUhLaWVnmpWV8vLy3N3fwr/Bzc3OtLi9eXp/Z2NloZqZo6Kg2+DijZKXZ2ptYGJlVVdbU1RXU1VYl5SY0tHTyczOISMnLi4xOjo8RkZIZ2NlmZWV8v" +
+            "Hy29vdxsXHzs/Rpqmufn6Da2dppqCeoZ+e3eHjlZqec3V5cHF1Y2VpW11hV1lcmJaZ09PWsbW5ISMmLCwvNzc5RENFZmRkmJaV8vLy2drcy8zOycrNoqSo" +
             "ioqOcm9xramnnZub3+LloaWphIaKf4CEcXN3aWpuYmNmnJue1NXZj5SYISImLCwvNTU3QUFCY2NjlpWU8fLy19jZy8zOxMTIqaqvlZWaeXd5sq6umZiY4u" +
             "TnqKyvjpCUiYqNhIWIent/dHV4oaCkztDVgIWLIiMnLCsvNDQ2Pj4/XV5ejY6O7/DxyMnLt7i6vby+ubq+pKWpgH+CuLW1k5GS5ebosbO3lZaajY6RjI2P" +
             "hoeKhYaJp6erxcbKio6TJScsKysvMjI1OTo7U1VVfX9/4+Tlt7i7hYCEqKSkysvOtbi8i4uNvry9i4qK3+Dhvb/CnZ6hk5OXlJWXj5CSkZKUq6quubq+pa" +
@@ -1174,63 +1174,6 @@ namespace OtsukaNo6Widget
         }
     }
 
-    // ------------------------------------------------------------------ dark slit mirrored in the lip under the window
-    // It is a reflection of the window's edge, so it is interrupted wherever a hand passes over it.
-    class LipSlit : FrameworkElement
-    {
-        double hour = 999, minute = 999;
-        public void Set(double minDeg, double hourDeg)
-        {
-            if (Math.Abs(minDeg - minute) < 0.01 && Math.Abs(hourDeg - hour) < 0.01) return;
-            minute = minDeg; hour = hourDeg; InvalidateVisual();
-        }
-        protected override void OnRender(DrawingContext dc)
-        {
-            if (hour > 900) return;
-            double a = GapAt(minute), b = GapAt(hour), g1 = Math.Min(a, b), g2 = Math.Max(a, b);
-            const double half = 18;
-            Segment(dc, 1530, Math.Min(2121, g1 - half)); Segment(dc, Math.Max(1530, g1 + half), Math.Min(2121, g2 - half)); Segment(dc, Math.Max(1530, g2 + half), 2121);
-        }
-        static double GapAt(double deg) { return Geo.PX + Math.Tan(deg * Math.PI / 180) * 280; }
-        static List<Point> up, lo;
-        static void Prepare()
-        {
-            up = new List<Point>(); lo = new List<Point>();
-            for (double s = 191.9; s > 0; s -= 0.1)
-            {
-                Point p = Steel.OutlinePoint(s, 0);
-                if (p.Y < 2440 || p.X < 1440 || p.X > 2220) continue;
-                double t = Math.Abs(p.X - 1826) / 300;
-                up.Add(Steel.OutlinePoint(s, 31.5 + 3 * t * t)); lo.Add(Steel.OutlinePoint(s, 44.5 + 2.5 * t));
-            }
-        }
-        static Point AtX(List<Point> l, double x)
-        {
-            for (int i = 1; i < l.Count; i++)
-                if (l[i].X >= x) { double t = Geo.Clamp((x - l[i - 1].X) / (l[i].X - l[i - 1].X), 0, 1); return new Point(x, Geo.Mix(l[i - 1].Y, l[i].Y, t)); }
-            return l[l.Count - 1];
-        }
-        static readonly Brush dark = Art.B(255, 27, 20, 15);
-        static readonly Pen glow = Art.Pn(Art.B(150, 120, 86, 48), 2.6, false);
-        void Segment(DrawingContext dc, double x0, double x1)
-        {
-            if (x1 - x0 < 5) return;
-            if (up == null) Prepare();
-            StreamGeometry g = new StreamGeometry(), e = new StreamGeometry();
-            using (StreamGeometryContext c = g.Open())
-            using (StreamGeometryContext h = e.Open())
-            {
-                c.BeginFigure(AtX(up, x0), true, true);
-                for (double x = x0 + 12; x < x1; x += 12) c.LineTo(AtX(up, x), true, true);
-                c.LineTo(AtX(up, x1), true, true);
-                Point p = AtX(lo, x1); c.LineTo(p, true, true); h.BeginFigure(p, false, false);
-                for (double x = x1 - 12; x > x0; x -= 12) { p = AtX(lo, x); c.LineTo(p, true, true); h.LineTo(p, true, true); }
-                p = AtX(lo, x0); c.LineTo(p, true, true); h.LineTo(p, true, true);
-            }
-            dc.DrawGeometry(dark, null, g); dc.DrawGeometry(null, glow, e);
-        }
-    }
-
     // ------------------------------------------------------------------ the watch face
     class WatchFace : Canvas
     {
@@ -1239,7 +1182,6 @@ namespace OtsukaNo6Widget
         public readonly RotateTransform RotDateA = new RotateTransform(0, Geo.CX, Geo.CY), RotDateB = new RotateTransform(0, Geo.CX, Geo.CY);
         public readonly Path DateA = new Path(), DateB = new Path();
         public readonly DiscSlots Slots = new DiscSlots();
-        readonly LipSlit slit = new LipSlit();
         readonly UIElement deepMin, deepHour, nearMin, nearHour;
         readonly List<UIElement> cached = new List<UIElement>();
 
@@ -1294,7 +1236,6 @@ namespace OtsukaNo6Widget
             Add(root, BuildHand(1702.5, true), false).RenderTransform = rotMin;
 
             Add(root, front, true);
-            root.Children.Add(slit);
         }
 
         FrameworkElement Add(Canvas to, Drawing d, bool cache)
@@ -1325,7 +1266,6 @@ namespace OtsukaNo6Widget
             double m = (minDeg - Geo.Min0) / Geo.MinStep;
             rotCamA.Angle = 0.573 * (m - 50);
             rotCamB.Angle = 0.21 * (m - 50);
-            slit.Set(minDeg, hourDeg);
             deepMin.Opacity = nearMin.Opacity = Geo.Smooth(-6, -26, minDeg);
             deepHour.Opacity = nearHour.Opacity = Geo.Smooth(-6, -26, hourDeg);
         }
