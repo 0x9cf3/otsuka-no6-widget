@@ -42,4 +42,7 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${{ github.ref_name }}" dist/OtsukaNo6-Widget.zip --title "${{ github.ref_name }}" --generate-notes
+        run: |
+          gh release view "${{ github.ref_name }}" *> $null
+          if ($LASTEXITCODE -eq 0) { gh release upload "${{ github.ref_name }}" dist/OtsukaNo6-Widget.zip --clobber }
+          else { gh release create "${{ github.ref_name }}" dist/OtsukaNo6-Widget.zip --title "${{ github.ref_name }}" --generate-notes }
