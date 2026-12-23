@@ -1,0 +1,45 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile with the .NET Framework C# compiler
+        shell: cmd
+        run: build.cmd
+
+      - name: Smoke test (render a still image)
+        shell: pwsh
+        run: |
+          $p = Start-Process .\OtsukaNo6.exe -ArgumentList '--render preview.png 09:10:30 25 600' -Wait -PassThru
+          if ($p.ExitCode -ne 0 -or -not (Test-Path preview.png)) { throw "render failed" }
+
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Compress-Archive -Path OtsukaNo6.exe, README.md, LICENSE -DestinationPath dist/OtsukaNo6-Widget.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OtsukaNo6-Widget
+          path: dist/OtsukaNo6-Widget.zip
+
+      - name: Publish release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ github.ref_name }}" dist/OtsukaNo6-Widget.zip --title "${{ github.ref_name }}" --generate-notes
