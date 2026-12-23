@@ -10,17 +10,18 @@ A fan-made Windows 11 desktop widget inspired by the **Otsuka Lotec No.6**, a me
 
 | Element | Behaviour |
 |---|---|
-| **Minute hand** (long) | Sweeps the outer 0–60 scale, then flies back to 0 on the hour with a small bounce |
-| **Hour hand** (short) | Sweeps the inner 0–12 scale, then flies back to 0 at 12 o'clock |
-| **Seconds disc** | Recessed under the dial. Its lower rim shows through the round window and makes one turn per minute |
+| **Minute hand** (long) | Sweeps the outer 0–60 scale, rests on 60 for the last seconds of the hour, then snaps back to 0 in about a tenth of a second |
+| **Hour hand** (short) | Sweeps the inner 0–12 scale, then snaps back to 0 at 12 o'clock together with the minute hand |
+| **Seconds disc** | Slotted silver disc, recessed under the dial. Its lower rim shows through the round window and makes one turn per minute |
+| **Retrograde cams** | The brass and bronze arms behind the window move with the minute hand and drop back with it |
 | **Beat rate** | 28,800 vph, the beat rate of the MIYOTA 9015: 8 small steps per second, like a mechanical movement |
-| **Date** | Round aperture on the right, rolls over at midnight |
+| **Date** | Funnel-shaped aperture on the right with tilted numerals, rolls over at midnight |
 | **Startup** | Hands sweep up from zero to the current time, as if the watch is being set |
 
 <p align="center">
-  <img src="docs/seconds-window.png" width="300" alt="Recessed seconds disc">
+  <img src="docs/seconds-window.png" width="300" alt="Seconds disc and retrograde cams behind the window">
   &nbsp;
-  <img src="docs/bezel-detail.png" width="300" alt="Bezel and screw detail">
+  <img src="docs/bezel-detail.png" width="300" alt="Brushed case ring, screws and crown">
 </p>
 
 ## Install
@@ -50,7 +51,7 @@ No SDK or Visual Studio needed. The C# compiler ships with Windows:
 build.cmd
 ```
 
-This produces `OtsukaNo6.exe` next to the source. The whole widget is one file, `OtsukaNo6.cs`, written in WPF and drawn entirely in code with no image assets.
+This produces `OtsukaNo6.exe` next to the source. The whole widget is one file, `OtsukaNo6.cs`, written in WPF and drawn entirely in code with no image assets. The metal is shaded pixel by pixel at startup and the dial text is stroked from traced centre lines. The shading uses small tables of brightness and colour values measured from the watch's photo on the [GPHG site](https://www.gphg.org/en/watches/no-6). The photo itself is not included.
 
 To render a still image without opening the widget:
 
